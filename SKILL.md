@@ -1,9 +1,9 @@
 ---
-name: ios-app-extractor
+name: ios-app-info-summary
 description: Extracts detailed iOS app information from the iTunes API using an app URL or name.
 ---
 
-# iOS App Extractor Skill
+# iOS App Info Summary Skill
 
 This skill allows you to extract detailed information about an iOS app from the iTunes Store.
 
